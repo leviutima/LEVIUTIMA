@@ -11,8 +11,8 @@
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="18" height="18" /> **Arquitetura:** FSD, modular e Clean Architecture<br>
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="18" height="18" /> **Analytics:** eventos, GA4 e funil
 
-<a href="mailto:"><img src="https://img.shields.io/badge/Email-1f2a44?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
-<a href="https://linkedin.com/in/"><img src="https://img.shields.io/badge/in%20LinkedIn-1f2a44?style=for-the-badge" /></a>
+<a href="mailto:levi.utima@gmail.com"><img src="https://img.shields.io/badge/Email-1f2a44?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
+<a href="https://www.linkedin.com/in/leviutima/"><img src="https://img.shields.io/badge/in%20LinkedIn-1f2a44?style=for-the-badge" /></a>
 <img src="https://img.shields.io/badge/SP%20%C2%B7%20Remoto-1f2a44?style=for-the-badge&logo=googlemaps&logoColor=58a6ff" />
 
 
